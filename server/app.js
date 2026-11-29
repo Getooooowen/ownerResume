@@ -111,6 +111,12 @@ function ensureDb () {
   return dbReady
 }
 
+/* ---------------- 公开接口 ---------------- */
+
+// 健康检查必须放在数据库中间件之前：它只证明进程存活，不应被数据库初始化阻塞，
+// 否则冷启动或数据库抖动时健康检查会跟着超时，误导监控。
+app.get('/api/health', (_req, res) => res.json({ ok: true }))
+
 // 每个请求进来前确保数据库连接池已就绪（幂等，仅首次真正初始化）
 app.use(async (_req, _res, next) => {
   try {
@@ -120,10 +126,6 @@ app.use(async (_req, _res, next) => {
     next(err)
   }
 })
-
-/* ---------------- 公开接口 ---------------- */
-
-app.get('/api/health', (_req, res) => res.json({ ok: true }))
 
 app.get('/api/posts', async (_req, res, next) => {
   try {
