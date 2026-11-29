@@ -50,7 +50,8 @@ onUnmounted(() => {
 watch(menuOpen, (open) => lockScroll(open))
 
 const go = (id: string) => {
-  if(id == 'admin') return window.location.href = '/admin'
+  if (id == 'admin')
+    return (window.location.href = `${import.meta.env.BASE_URL}admin.html`)
   if (menuOpen.value) {
     menuOpen.value = false
     lockScroll(false)

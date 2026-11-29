@@ -2,7 +2,11 @@ import { fileURLToPath, URL } from 'node:url'
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 
+// 部署到 GitHub Pages 时仓库名是子路径，需要带 base；本地开发保持根路径
+const isGitHubPages = process.env.GITHUB_PAGES === 'true'
+
 export default defineConfig({
+  base: isGitHubPages ? '/ownerResume/' : '/',
   plugins: [vue()],
   resolve: {
     alias: {

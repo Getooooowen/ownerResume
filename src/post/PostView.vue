@@ -5,6 +5,8 @@ import { getPost, type BlogPost } from '@/api/posts'
 import { useTheme } from '@/composables/useTheme'
 import { renderMarkdown } from '@/lib/markdown'
 
+const baseUrl = import.meta.env.BASE_URL
+
 const post = ref<BlogPost | null>(null)
 const html = ref('')
 const error = ref('')
@@ -18,7 +20,7 @@ const formatDate = (value: string) =>
   value ? value.slice(0, 10).replaceAll('-', '.') : ''
 
 const goBack = () => {
-  window.location.href = '/index.html#blog'
+  window.location.href = `${import.meta.env.BASE_URL}index.html#blog`
 }
 const toTop = () => {
   window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -65,7 +67,7 @@ onUnmounted(() => {
       <div class="container article-top-inner">
         <button class="back-link select-none" @click="goBack">← 返回博客</button>
         <div class="top-actions">
-          <a href="/index.html">主站</a>
+          <a :href="`${baseUrl}index.html`">主站</a>
           <button @click="toggle">
             {{ theme === 'dark' ? '☀ 浅色' : '☾ 深色' }}
           </button>

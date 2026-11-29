@@ -13,6 +13,8 @@ import {
 import { useTheme } from '@/composables/useTheme'
 import { renderMarkdown } from '@/lib/markdown'
 
+const baseUrl = import.meta.env.BASE_URL
+
 const TOKEN_KEY = 'blog_admin_token'
 
 interface FormState {
@@ -170,7 +172,7 @@ onMounted(() => {
     <header class="admin-top">
       <div class="admin-brand mono">fxx<span>/</span>blog admin</div>
       <div class="admin-top-actions">
-        <a class="ghost-btn" href="/index.html">← 返回主站</a>
+        <a class="ghost-btn" :href="`${baseUrl}index.html`">← 返回主站</a>
         <button class="ghost-btn" @click="toggle">
           {{ theme === 'dark' ? '☀ 浅色' : '☾ 深色' }}
         </button>

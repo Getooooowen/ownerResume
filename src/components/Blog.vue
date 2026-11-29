@@ -33,7 +33,7 @@ async function loadPosts() {
 }
 
 function goToPost(id: number) {
-  window.location.href = `/post.html?id=${id}`
+  window.location.href = `${import.meta.env.BASE_URL}post.html?id=${id}`
 }
 
 async function openPreview(id: number) {
