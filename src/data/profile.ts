@@ -13,7 +13,7 @@ export interface HeroStat {
 
 export const profile = {
   /** 顶部 Logo 文案（拼音缩写即可） */
-  logo: "fxx",
+  logo: "Fxx",
   name: "冯肖骁",
   englishName: "FENG XIAOXIAO",
   role: "前端开发工程师",
@@ -138,10 +138,20 @@ export const skillGroups: SkillGroup[] = [
     title: "跨端开发",
     desc: "小程序 + H5 双线作战",
     skills: [
-      { name: "uni-app 跨平台", level: 90, years: 3, note: "微信 / 支付宝小程序" },
+      {
+        name: "uni-app 跨平台",
+        level: 90,
+        years: 3,
+        note: "微信 / 支付宝小程序",
+      },
       { name: "微信小程序", level: 88, years: 4, note: "原生 + uni-app 开发" },
       { name: "移动端适配", level: 88, years: 5, note: "异形屏 / 全面屏兼容" },
-      { name: "跨端性能优化", level: 82, years: 3, note: "分包 / 首屏 / 长列表" },
+      {
+        name: "跨端性能优化",
+        level: 82,
+        years: 3,
+        note: "分包 / 首屏 / 长列表",
+      },
     ],
   },
   {
@@ -173,15 +183,30 @@ export const skillGroups: SkillGroup[] = [
     title: "工程化与拓展",
     desc: "正在解锁的第二技能树",
     skills: [
-      { name: "Webpack 打包优化", level: 80, years: 4, note: "分包策略 / 体积瘦身" },
+      {
+        name: "Webpack 打包优化",
+        level: 80,
+        years: 4,
+        note: "分包策略 / 体积瘦身",
+      },
       {
         name: "Sentry 监控体系",
         level: 80,
         years: 3,
         note: "SourceMap 逆向定位 / 告警闭环",
       },
-      { name: "OSS / COS 云存储", level: 78, years: 3, note: "静态资源托管 / CDN" },
-      { name: "Node.js / MySQL", level: 55, years: 1, note: "本站后端（学习中）" },
+      {
+        name: "OSS / COS 云存储",
+        level: 78,
+        years: 3,
+        note: "静态资源托管 / CDN",
+      },
+      {
+        name: "Node.js / MySQL",
+        level: 55,
+        years: 1,
+        note: "本站后端（学习中）",
+      },
     ],
   },
 ];
@@ -302,7 +327,7 @@ export const plannedPosts: PlannedPost[] = [
 
 export const about = {
   paragraphs: [
-    "2020 年入行至今，5 年 Web 前端开发经验，全程负责需求分析、开发、联调、优化、上线与迭代，具备完整的业务闭环落地能力。",
+    "2020年入行至今，6年Web前端开发经验，全程负责需求分析、开发、联调、优化、上线与迭代，具备完整的业务闭环落地能力。",
     "精通 Vue 全家桶与 uni-app 跨端开发，深度参与过零工 / 招聘 / 薪酬等中大型项目，擅长「管理后台 + 小程序」双赛道；在权限系统、性能优化、组件封装、复杂交互、大数据列表、跨端兼容上有大量一线实战。",
     "工作之外，我在系统性地补全后端能力（Node.js / MySQL），这个网站就是我的练兵场。读完代码如果想说点什么，欢迎邮件。",
   ],
