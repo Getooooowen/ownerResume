@@ -130,7 +130,7 @@ app.use(async (_req, _res, next) => {
 app.get('/api/posts', async (_req, res, next) => {
   try {
     const rows = await getSql()`
-      SELECT id, title, summary, tags, views, created_at, updated_at
+      SELECT id, title, summary, tags, status, is_delete, views, created_at, updated_at
       FROM blog_posts WHERE status = 1 AND is_delete = 0
       ORDER BY created_at DESC, id DESC
     `
