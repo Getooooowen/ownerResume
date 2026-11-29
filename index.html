@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>冯肖骁 · 前端开发工程师</title>
+    <meta
+      name="description"
+      content="5 年经验前端开发工程师的个人网站：工作经历、技术栈、代表项目与技术博客。"
+    />
+    <meta property="og:title" content="冯肖骁 · 前端开发工程师" />
+    <meta property="og:description" content="5 年前端经验 · 交互与工程化 · 正在解锁全栈" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#070b15" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // 首屏前同步主题，避免闪烁
+      try {
+        var saved = localStorage.getItem('theme')
+        if (saved !== 'dark' && saved !== 'light') {
+          saved = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+        }
+        document.documentElement.dataset.theme = saved
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
